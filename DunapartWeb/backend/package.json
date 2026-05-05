@@ -1,0 +1,9 @@
+{
+  "name": "dunapart-sync-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DunapartWeb kozponti szinkron backend",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,16 @@
+﻿{
+  "name": "Dunapart",
+  "short_name": "Dunapart",
+  "description": "Dunapart iPhone webapp hírekkel, programokkal, jelöltekkel és admin felülettel.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06182f",
+  "theme_color": "#06182f",
+  "lang": "hu-HU",
+  "icons": [
+    { "src": "assets/dunapart-logo.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/dunapart-logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

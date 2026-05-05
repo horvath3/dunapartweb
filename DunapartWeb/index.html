@@ -1,0 +1,42 @@
+﻿<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#06182f" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Dunapart" />
+  <title>Dunapart</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="assets/dunapart-logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="appShell" class="app-shell">
+    <header class="topbar">
+      <button id="backButton" class="icon-button hidden" aria-label="Vissza">←</button>
+      <div class="brand">
+        <img src="assets/dunapart-logo.png" alt="Dunapart logó" />
+        <div><strong>Dunapart</strong><span data-install-only>PWA iPhone verzió</span></div>
+      </div>
+      <button id="installHelpButton" class="icon-button" aria-label="Telepítési útmutató">?</button>
+    </header>
+
+    <main id="view" class="view" tabindex="-1"></main>
+
+    <nav class="tabbar" aria-label="Fő navigáció">
+      <div class="tab-indicator" aria-hidden="true"></div>
+      <button data-route="home" class="tab active"><span>⌂</span><small>Főoldal</small></button>
+      <button data-route="news" class="tab"><span>▤</span><small>Hírek</small></button>
+      <button data-route="programs" class="tab"><span>◫</span><small>Program</small></button>
+      <button data-route="candidates" class="tab"><span>◎</span><small>Jelöltek</small></button>
+      <button data-route="menu" class="tab"><span>◌</span><small>Menü</small></button>
+    </nav>
+  </div>
+
+  <dialog id="modal" class="modal"><div id="modalContent"></div></dialog>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
